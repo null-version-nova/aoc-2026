@@ -44,10 +44,8 @@ pub fn part2() {
         count[i] += 1;
     }
     let mut idx = 0;
-    println!("{:?}",count);
     for i in 0..6 {
         if count[i as usize] == 0 {
-            println!("Ccurrent distance is {}.",dist);
             continue
         }
         if idx != i {
@@ -57,11 +55,9 @@ pub fn part2() {
             idx = i;
         }
         if count[i as usize] == 0 {
-            println!("Ccurrent distance is {}.",dist);
             continue
         }
         dist += count[i as usize] * 6;
-        println!("Ccurrent distance is {}.",dist);
     }
     println!("Total distance is {}.",dist);
 }
